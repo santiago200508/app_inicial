@@ -1,0 +1,30 @@
+GET http://127.0.0.1:5000
+
+###
+GET http://127.0.0.1:5000/api/producto
+
+###
+GET http://127.0.0.1:5000/api/producto/1
+
+###
+POST http://127.0.0.1:5000/api/add
+Content-Type: application/json
+
+{
+    "id_prod": 1,
+    "nom_prod": "Televisor",
+    "proveedor": "Samsung"
+}
+
+###
+PUT http://127.0.0.1:5000/api/update/1
+Content-Type: application/json
+
+{
+    "nom_prod": "Televisor 4K",
+    "proveedor": "LG"
+}
+
+###
+DELETE http://127.0.0.1:5000/api/borrar/1
+
